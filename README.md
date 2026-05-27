@@ -155,13 +155,11 @@ npm run lint
 
 ## Screenshots
 
-Agregar aca capturas de la aplicacion funcionando antes de entregar.
+Guardar las capturas en `docs/screenshots/`.
 
-Ejemplo:
+![Lista de tareas](./docs/screenshots/task-list.png)
 
-```md
-![Aplicacion de tareas](./docs/screenshots/task-list.png)
-```
+![Tarea completada](./docs/screenshots/task-completed.png)
 
 ## Notas
 

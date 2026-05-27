@@ -106,6 +106,12 @@ function TaskList() {
   }
 
   const handleDelete = async (taskId) => {
+    const shouldDelete = window.confirm('Seguro que queres eliminar esta tarea?')
+
+    if (!shouldDelete) {
+      return
+    }
+
     try {
       setError('')
 

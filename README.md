@@ -157,9 +157,25 @@ npm run lint
 
 Guardar las capturas en `docs/screenshots/`.
 
-![Lista de tareas](./docs/screenshots/task-list.png)
+### Lista de tareas
 
-![Tarea completada](./docs/screenshots/task-completed.png)
+![Lista de tareas](./docs/screenshots/01-task-list.png)
+
+### Crear tarea
+
+![Crear tarea](./docs/screenshots/02-create-task.png)
+
+### Editar tarea
+
+![Editar tarea](./docs/screenshots/03-edit-task.png)
+
+### Completar tarea
+
+![Completar tarea](./docs/screenshots/04-complete-task.png)
+
+### Eliminar tarea
+
+![Eliminar tarea](./docs/screenshots/05-delete-task.png)
 
 ## Notas
 

@@ -155,7 +155,6 @@ npm run lint
 
 ## Screenshots
 
-Guardar las capturas en `docs/screenshots/`.
 
 ### Lista de tareas
 
